@@ -1,0 +1,336 @@
+/*awal navbar*/
+*{
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family:'Arial';
+}
+.wrapper{
+    width: 1001px;
+    margin: auto;
+    position: relative;
+}
+.logo a{
+    font-size: 30px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 800;
+    color: #f8f6f5;
+    float: left;
+}
+.menu{
+    float:right;
+}
+nav{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    line-height: 80px;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0px;
+    background-color: rgb(5, 5, 0);
+    z-index: 1;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+nav ul li{
+    float: left;
+}
+nav ul li a{
+    color: rgb(244, 242, 242);
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 16px 0px 16px;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    text-decoration: underline;
+}
+a.order{
+    background: #0000FF;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding:10px 15px 10px 15px;
+    color: aliceblue;
+    cursor: pointer;
+    font-weight: bold;
+}
+/*akhir navbar*/
+
+/*AWAL BANNER*/
+section{
+    margin: 0px;
+    display: flex;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+.kolom{
+    text-align: left;
+    margin-top: 50px;
+    margin-bottom: 0px;
+    color: #121212;
+}
+.kolom .deskripsi{
+    font-size: 18px;
+    font-family:'Times New Roman', Times, serif;
+    color: #0b0700;
+    line-height: 25px;
+    justify-content:first baseline;
+}
+p{
+    font-family:'comic ms sans';
+    color: #0f0900;
+    line-height: 20px;
+}
+h2{
+    font-family: 'comic sans ms';
+    font-weight: 700;
+    font-size: 45px;
+    margin-bottom: 30px;
+    color: #0000FF;
+    width: 100%;
+    line-height: 60px;
+}
+/*pembungkus gambar banner*/
+.gambar{
+    margin-top: 50px;
+    width: 480px;
+    height: auto;
+    float: right;
+    border-radius: 24px;
+    object-fit: cover;
+    box-shadow: 0 10px 20px rgb(100, 149, 237);
+    transition: transform 0.3s ease;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    transform: translateY(-4px);
+    gap: 40px;
+}
+a.reservasi{
+    background: #0000FF;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding:10px 15px 10px 15px;
+    color: aliceblue;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/*AKHIR BANNNER*/
+
+/* Services Section */
+.services {
+    padding: 100px 0;
+    color: #f8f6f5;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+.service-card {
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+    background-color: #6495ED;
+}
+.service-card:hover {
+    transform: translateY(-10px);
+}
+.service-icon {
+    font-size: 3rem;
+    color: var(--secondary);
+    margin-bottom: 20px;
+    border-radius: 80px;
+}
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #090300;
+    background-color:transparent;
+}
+.service-card p {
+    color: #f6f4f3;
+    color: #090300;
+    background-color:transparent;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/*footer*/
+.footer {
+    width: 100%;
+    height: auto;
+    background: #161616;
+    color: #ffffff;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    column-gap: 30px;
+}
+.footer-column {
+    text-align: center;
+}
+.footer-column h2,
+.footer-column h1 {
+    font-family:'Times New Roman';
+    color: #ffffff;
+}
+.footer-column h2 {
+    font-size: 30px;
+    font-weight: 600px;
+    margin-bottom: 30px;
+}
+.footer-column h1 {
+    font-size: 30px;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+/*contact*/
+.contact {
+    text-align: left;
+    padding-left: 80px;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+    line-height: 1;
+}
+.contact-item i {
+    width: 35px;
+    margin-right: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+/*about*/
+.about {
+    padding: 0 0px;
+}
+.deskripsi-footer {
+    max-width: 300px;
+    margin: 0 auto;
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #eeeeee;
+    font-family: 'Times New Roman', Times, serif;
+}
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 3px;
+}
+.social-icons a {
+    width: 5px;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #222831;
+    text-decoration: none;
+    font-size: 22px;
+    transition: 0.3s ease;
+}
+.social-icons a:hover {
+    background: #6495ED;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/*opening hours*/
+.hours {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.hours p {
+    font-size: 20px;
+    color: #eeeeee;
+    margin-bottom: 10px;
+}
+.reserved{
+    font-size: 24px;
+    color: #eeeeee;
+    margin-bottom: 20px;
+    margin-top: 40px;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-collapse: separate; /* Wajib diset separate */
+    border-spacing: 15px;
+}
+
+/* Komentar Rekanan / Testimoni Section */
+.testimoni-section {
+    padding: 60px 0 90px 0;
+    display: block;
+}
+.testimoni-section .section-title h2 {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    color: #222831;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+.testimoni-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.testimoni-card {
+    background-color: #222831;
+    color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 6px;
+}
+.testimoni-card p {
+    color: #f1f1f1;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+.testimoni-card h4 {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+.testimoni-card span {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #cccccc;
+}
